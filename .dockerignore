@@ -1,0 +1,4 @@
+**/bin
+**/obj
+frontend/web/node_modules
+frontend/web/dist
